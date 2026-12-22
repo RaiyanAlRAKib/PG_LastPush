@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "899144987879",
+    "project_id": "pathshalago",
+    "storage_bucket": "pathshalago.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:899144987879:android:c2b26740d779c7878a1e42",
+        "android_client_info": {
+          "package_name": "com.example.pathshala_go_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-Vb5tnpkV7hBAINMI87YwL5FTtEehnk8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
